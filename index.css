@@ -1,4 +1,5 @@
-body {
+body{
+    color: white;
+    font-family: monospace;
     background-color: cadetblue;
-    color: coral;
 }
